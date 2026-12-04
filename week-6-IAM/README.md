@@ -24,7 +24,7 @@ The purpose of this lab is to understand how IAM helps manage identities and con
 - Learn how access to AWS resources is controlled.
 - Understand the importance of security and access management.
 
-## 3. Lab Activities
+## 3.Lab Activities
 
 The lab focuses on the following IAM concepts and activities:
 
@@ -43,15 +43,11 @@ Understanding policies and how they define permissions for accessing AWS resourc
 ### 3.5 Permissions and Access Control
 Learning how permissions determine which AWS actions users and roles are allowed to perform.
 
-## 4. Screenshots
 
-Screenshots of the practical lab activities are included in the `screenshots` folder.
-
-They provide visual documentation of the AWS IAM environment and the activities performed during the lab.
 
 ## 5. Certificate
 
-The certificate obtained from the AWS training is available in the `certificate` folder.
+The certificate obtained from the AWS training is available in the IAM.pdf.
 
 ## 6. Learning Outcomes
 
